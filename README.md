@@ -1,10 +1,6 @@
-# elapsed-dots
-Minimal lock screen wallpaper showing your year progress as a dot grid. Lightweight, offline, no background service.
-
-
 <div align="center">
 
-# <APP_NAME>
+# Elapsed Dots
 
 **Watch time pass, one dot at a time, right on your Android lock screen.**
 
@@ -29,7 +25,7 @@ A tiny, offline app that draws a minimalist dot-grid wallpaper for any 365-day p
 
 ## Why
 
-Seeing how much of the year is behind you, every time you pick up your phone, is a quiet and effective reminder. Most apps that do this are iOS-only, ad-supported, or run as battery-hungry live wallpapers. <APP_NAME> takes the opposite approach: it draws **one static image per day**, hands it to the system, and gets out of the way.
+Seeing how much of the year is behind you, every time you pick up your phone, is a quiet and effective reminder. Most apps that do this are iOS-only, ad-supported, or run as battery-hungry live wallpapers. Elapsed Dots takes the opposite approach: it draws **one static image per day**, hands it to the system, and gets out of the way.
 
 ## Features
 
@@ -57,7 +53,7 @@ Requires **Android 8.0 (API 26) or newer**.
 Android (and especially some manufacturers) can delay or block background work. If your wallpaper updates late or not at all:
 
 - Open the app at least once and tap **Set**, so the system treats it as active.
-- Go to **Settings → Apps → <APP_NAME> → Battery** and choose **Unrestricted** (on Samsung: **Not optimized / Unrestricted**).
+- Go to **Settings → Apps → Elapsed Dots → Battery** and choose **Unrestricted** (on Samsung: **Not optimized / Unrestricted**).
 - **Samsung:** turn off *Put unused apps to sleep* for this app and remove it from the *Sleeping apps* list.
 - **Xiaomi / Redmi / POCO:** enable *Autostart* for the app and set battery saver to *No restrictions*. Pin the app in Recents (lock icon) so cleaning does not kill it.
 - Do not **Force stop** the app. Android cancels all scheduled work for force-stopped apps until you open them again. On the next launch, the app catches up on a missed day automatically.
@@ -87,8 +83,8 @@ The whole app is built around doing as little as possible.
 You need [Android Studio](https://developer.android.com/studio) (current stable release) with JDK 17 or newer.
 
 ```bash
-git clone https://github.com/<GITHUB_USER>/<REPO_NAME>.git
-cd <REPO_NAME>
+git clone "https://github.com/yan000-git/elapsed dots.git"
+cd "elapsed dots"
 ```
 
 Open the folder in Android Studio, wait for Gradle to sync, then press **Run ▶** with a phone connected over USB (USB debugging enabled) or an emulator.
@@ -116,7 +112,7 @@ If this is not quite what you need, these are worth a look (not affiliated with 
 - **OneDot**, live wallpapers and widgets.
 - [**LifeDots**](https://github.com/humonious17/LifeDots), an open-source live wallpaper.
 
-What <APP_NAME> focuses on: a custom start date, no live wallpaper, no ads, no internet, and fully open source.
+What Elapsed Dots focuses on: a custom start date, no live wallpaper, no ads, no internet, and fully open source, and most important extremly low resource usage.
 
 ## Contributing
 
@@ -128,7 +124,7 @@ This project is licensed under the **GNU General Public License v3.0**. See [`LI
 
 ### Commercial licensing
 
-If you want to use this code in a closed-source or proprietary product without the obligations of the GPL, a separate commercial license may be available. Contact: `<CONTACT_EMAIL>`.
+If you want to use this code in a closed-source or proprietary product without the obligations of the GPL, a separate commercial license may be available. Contact: 363157894+yan000-git@users.noreply.github.com
 
 ## Acknowledgements
 

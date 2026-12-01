@@ -83,8 +83,8 @@ The whole app is built around doing as little as possible.
 You need [Android Studio](https://developer.android.com/studio) (current stable release) with JDK 17 or newer.
 
 ```bash
-git clone "https://github.com/yan000-git/elapsed dots.git"
-cd "elapsed dots"
+git clone https://github.com/yan000-git/elapsed-dots.git
+cd elapsed-dots
 ```
 
 Open the folder in Android Studio, wait for Gradle to sync, then press **Run ▶** with a phone connected over USB (USB debugging enabled) or an emulator.
@@ -112,7 +112,7 @@ If this is not quite what you need, these are worth a look (not affiliated with 
 - **OneDot**, live wallpapers and widgets.
 - [**LifeDots**](https://github.com/humonious17/LifeDots), an open-source live wallpaper.
 
-What Elapsed Dots focuses on: a custom start date, no live wallpaper, no ads, no internet, and fully open source, and most important extremly low resource usage.
+What Elapsed Dots focuses on: a custom start date, no live wallpaper, no ads, no internet, and fully open source.
 
 ## Contributing
 
@@ -124,7 +124,7 @@ This project is licensed under the **GNU General Public License v3.0**. See [`LI
 
 ### Commercial licensing
 
-If you want to use this code in a closed-source or proprietary product without the obligations of the GPL, a separate commercial license may be available. Contact: 363157894+yan000-git@users.noreply.github.com
+If you want to use this code in a closed-source or proprietary product without the obligations of the GPL, a separate commercial license may be available. Contact: `<open an issue>`.
 
 ## Acknowledgements
 

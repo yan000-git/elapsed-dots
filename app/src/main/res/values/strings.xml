@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">Elapsed Dots</string>
+
+    <!-- Main screen -->
+    <string name="bar_date">Date</string>
+    <string name="bar_colors">Colors</string>
+    <string name="bar_more">More</string>
+    <string name="bar_set">Set</string>
+    <string name="period_range">Period: %1$s – %2$s · %3$d days</string>
+    <string name="msg_wallpaper_set">Lock screen wallpaper updated</string>
+    <string name="msg_wallpaper_failed">Could not set the wallpaper</string>
+    <string name="dialog_ok">OK</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_done">Done</string>
+
+    <!-- Colors sheet -->
+    <string name="colors_title">Color scheme</string>
+    <string name="colors_custom">Custom colors</string>
+    <string name="color_background">Background</string>
+    <string name="color_dots">Dots</string>
+    <string name="color_shadows">Dot shadows</string>
+    <string name="picker_title_background">Background color</string>
+    <string name="picker_title_dots">Dot color</string>
+    <string name="picker_title_shadows">Dot shadow color</string>
+    <string name="picker_hue">Hue</string>
+    <string name="picker_saturation">Saturation</string>
+    <string name="picker_brightness">Brightness</string>
+    <string name="picker_hex">HEX</string>
+    <string name="preset_classic">Classic</string>
+    <string name="preset_paper">Paper</string>
+    <string name="preset_ocean">Ocean</string>
+    <string name="preset_sunset">Sunset</string>
+    <string name="preset_mint">Mint</string>
+    <string name="preset_lavender">Lavender</string>
+
+    <!-- More settings sheet -->
+    <string name="more_title">More settings</string>
+    <string name="auto_update_title">Daily auto-update</string>
+    <string name="auto_update_hint">The wallpaper refreshes right after midnight</string>
+    <string name="top_offset_title">Top offset: %1$d%%</string>
+    <string name="top_offset_hint">Adjust so the dots do not cover the lock screen clock</string>
+    <string name="horizontal_offset_title">Horizontal position: %1$s</string>
+    <string name="horizontal_offset_center">Center</string>
+    <string name="horizontal_offset_left">Left %1$d%%</string>
+    <string name="horizontal_offset_right">Right %1$d%%</string>
+    <string name="horizontal_offset_hint">Moves the grid left or right. 0% is the center.</string>
+    <string name="columns_title">Dots per row: %1$d</string>
+    <string name="columns_layout">Layout: %1$s (the remaining dots go at the bottom)</string>
+    <string name="columns_square">Square %1$d × %1$d</string>
+    <string name="caption_title">Caption under the grid</string>
+    <string name="caption_days_title">Days: show elapsed</string>
+    <string name="caption_days_hint">Off: days left (%1$d). On: days elapsed (%2$d).</string>
+    <string name="caption_percent_title">Percent: show elapsed</string>
+    <string name="caption_percent_hint">Off: percent left (%1$d%%). On: percent elapsed (%2$d%%).</string>
+    <string name="caption_word_title">Word “passed” instead of “left”</string>
+    <string name="caption_word_hint">Only changes the word, not the numbers</string>
+    <string name="size_title">Wallpaper size</string>
+    <string name="size_auto">Auto</string>
+    <string name="size_manual">Manual</string>
+    <string name="size_auto_hint">Auto: screen resolution, %1$s</string>
+    <string name="size_width">Width, px</string>
+    <string name="size_height">Height, px</string>
+    <string name="size_manual_hint">Allowed %1$d–%2$d px. Examples (width × height): 720 × 1520, 1080 × 2280, 1440 × 3040</string>
+    <string name="reset_settings">Reset settings</string>
+</resources>

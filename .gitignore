@@ -1,0 +1,19 @@
+# Gradle / Android Studio
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+/app/release/
+.kotlin/
+
+# Never publish signing keys or built packages (attach APKs to GitHub Releases instead)
+*.jks
+*.keystore
+keystore.properties
+*.apk
+*.aab

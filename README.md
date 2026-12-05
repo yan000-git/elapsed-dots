@@ -23,6 +23,7 @@ A tiny, offline app that draws a minimalist dot-grid wallpaper for any 365-day p
   &nbsp;&nbsp;
   <img src="screenshot/colors.jpg" width="260" alt="Colors tab of Main screen">
   <img src="screenshot/more.jpg" width="260" alt="More tab of Main screen">
+  <img src="screenshot/res.jpg" width="260" alt="Resource consumption">
 </p>
 
 ## Why

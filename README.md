@@ -18,7 +18,7 @@ A tiny, offline app that draws a minimalist dot-grid wallpaper for any 365-day p
 ## Screenshots
 
 <p align="center">
-  <img src="screenshot/lockscreen.jpg" width="260" alt="Wallpaper on the lock screen">
+  <img src="screenshot/lockscreens.jpg" width="260" alt="Wallpaper on the lock screen">
   <img src="screenshot/main.jpg" width="260" alt="Main screen with live preview">
   &nbsp;&nbsp;
   <img src="screenshot/colors.jpg" width="260" alt="Colors tab of Main screen">
